@@ -138,7 +138,7 @@
     }).join('');
     return '<div class="stack-lg"><section class="hero"><div class="hero__copy stack">' +
       '<h1>키워드를 이해로 끝내기</h1>' + count +
-      '<p>교수님 키워드 ' + ORDER.length + '개 중 <strong>' + okN + '개</strong>를 이해했다고 찍었습니다. 내 필기가 있는 칸부터 보세요.</p>' +
+      '<p>공부할 칸 ' + ORDER.length + '개 중 <strong>' + okN + '개</strong>를 이해했다고 찍었습니다. 내 필기가 있는 칸부터 보세요.</p>' +
       '<div class="actions"><a class="btn" href="#/k/' + nextKeyword() + '">이어서 공부하기</a>' +
       '<button class="btn btn--quiet" data-act="start" data-mode="mixed">10문제 풀기</button></div>' +
       '<div class="screen" aria-hidden="true"></div></div>' +
